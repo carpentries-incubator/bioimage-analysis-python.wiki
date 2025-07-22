@@ -87,3 +87,28 @@ The objectives below should be phrased in the perspective of the learner:
 - Learners will be able to identify connected pixels in images to identify objects of interest
 - Learners will be able to apply labeling techniques using connected components
 - Learners will be able to visualize labeled objects as an overlay of raw data
+
+## 7. Post-processing with Filters
+### Cleaning Segmentation
+- Learners will be able to utilize post-processing filters such as watershed, fill holes, opening/closing techniques, and removing objects touching image borders to improve objects segmentation for later measurements
+
+## 8. Measurements
+### Shape and Size Metrics
+- Learners will be able to use [`regionprops`](https://scikit-image.org/docs/0.24.x/api/skimage.measure.html#skimage.measure.regionprops) from [scikit-image](https://scikit-image.org/) to extract object-level measurements such as area, count, centroid, and circularity
+
+### Intensity Measurements
+- Learners will be able to measure the mean and standard deviation of an object's intensity
+
+### Exporting Data
+- Learners will be able to export processed data for further analysis as `csv` / `txt` files
+- Learners will be able to export result images as TIF files using [BioIO](https://bioio-devs.github.io/bioio/)
+
+## 9. Validation
+### Concept of Validation
+- Learners will be able to explain the concept of validation in image processing
+- Learners will be able to critically assess the segmentation results using appropriate validation techniques
+
+## 10. Capstone Challenge
+### Handling Multiple Images and workflows
+- Learners will be able to combine multiple processing steps into a reproducible workflow
+- Learners will be able to apply an existing workflow to several images in a batch analysis
