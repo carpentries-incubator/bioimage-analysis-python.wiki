@@ -43,6 +43,7 @@ The objectives below should be phrased in the perspective of the learner:
 
 ## 4. Image Exploration
 ### Histogram and Quality Control
+- Learners will be able to create and visualize a histogram with [Matplotlib](https://matplotlib.org/)
 - Learners will be able to identify common problems with image quality by looking at histograms (saturation, clipping, dynamic range)
 
 ### Display Adjustment
